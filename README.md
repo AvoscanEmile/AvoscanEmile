@@ -83,7 +83,7 @@ My related Linux security work includes exploring and configuring:
 - **Red Hat Certified System Administrator (RHCSA), RHEL 10** — [Verify credential](https://www.credly.com/badges/0007b5a1-8ed0-4987-848c-aeba50981482/public_url)
 - **AWS SAA** — [Verify credential](https://www.credly.com/badges/1a64bf11-e6f0-419f-8e95-5d74404c0cd1/public_url)
 
-**Currently studying:** AWS Certified Solutions Architect – Associate and HashiCorp Terraform Associate.
+**Currently studying:** HashiCorp Terraform Associate and CKA.
 
 **Additional training:** WithYouWithMe Cyber & Tech Program alumnus.
 
